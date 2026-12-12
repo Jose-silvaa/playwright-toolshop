@@ -13,9 +13,10 @@ test("should add a product to the cart", { tag: '@smoke' }, async ({ page }) => 
     await searchPage.allProductCards.first().click();
 
     const productName = (await productPage.productName.textContent())?.trim();
+    expect(productName, 'product name should be readable on the product page').toBeTruthy();
 
     await productPage.addToCart();
 
     await cartPage.openCart();
-    await expect(cartPage.itemNames).toContainText([productName ?? '']);
+    await expect(cartPage.itemNames).toContainText([productName!]);
 })
