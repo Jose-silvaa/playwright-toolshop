@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { SearchPage } from '../pages/SearchPage';
+import { SearchPage } from '../../pages/SearchPage';
 
 test("should display products when searching by a valid name", async ({page}) => {
 

@@ -9,6 +9,7 @@ export class SearchPage{
     readonly productNames: Locator;
     readonly productCards: Locator;
     readonly resultsList: Locator;
+    readonly allProductCards: Locator;
 
 
     constructor(private page: Page){
@@ -17,6 +18,7 @@ export class SearchPage{
         this.productNames = page.locator('[data-test="product-name"]');
         this.resultsList = page.locator('[data-test="search_completed"]');
         this.productCards = this.resultsList.locator('a.card');
+        this.allProductCards = page.locator('a.card');
     }
 
     async goto(){
