@@ -3,8 +3,7 @@ import { LoginPage } from '../../pages/LoginPage';
 import { AccountPage } from '../../pages/AccountPage';
 
 const VALID_USER = {
-    // "customer" was locked after failed login attempts, so the demo uses "customer2"
-    email: 'customer2@practicesoftwaretesting.com',
+    email: 'customer@practicesoftwaretesting.com',
     password: 'welcome01',
 };
 

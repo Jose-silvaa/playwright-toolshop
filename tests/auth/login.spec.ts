@@ -2,8 +2,7 @@ import { test, expect } from '@playwright/test';
 import { LoginPage } from '../../pages/LoginPage';
 
 const VALID_USER = {
-    // "customer" was locked after failed login attempts, so the demo uses "customer2"
-    email: 'customer2@practicesoftwaretesting.com',
+    email: 'customer@practicesoftwaretesting.com',
     password: 'welcome01',
 };
 
