@@ -77,8 +77,9 @@ export class RegisterPage extends BasePage {
     async registerAndLogin(user: NewUser) {
         await this.goto();
         await this.register(user);
-        await this.page.waitForURL(/\/auth\/login$/);
+        await expect(this.page).toHaveURL(/\/auth\/login$/);
         await new LoginPage(this.page).login(user.email, user.password);
-        await this.page.waitForURL(/\/account$/);
+        // Checks only the URL: waitForURL also waits for the "load" event, which may never fire here
+        await expect(this.page).toHaveURL(/\/account$/);
     }
 }
