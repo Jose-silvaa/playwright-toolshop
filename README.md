@@ -46,8 +46,7 @@ npx playwright install
 
 | Command | What it does |
 |---|---|
-| `npx playwright test` | Runs all tests in all browsers |
-| `npx playwright test --project=chromium` | Runs all tests in Chromium only |
+| `npx playwright test` | Runs all tests (Chromium) |
 | `npx playwright test tests/product-search.spec.ts` | Runs a single test file |
 | `npx playwright test --ui` | Opens UI Mode to run and watch tests step by step |
 | `npx playwright test --headed` | Runs tests with the browser visible |
